@@ -1,0 +1,22 @@
+{
+    "cmake.cmakePath": "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe",
+    "cmake.generator": "Ninja",
+    "cmake.configureArgs": [
+        "-DCMAKE_MAKE_PROGRAM=C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe",
+        "-DCMAKE_C_COMPILER=C:/msys64/ucrt64/bin/gcc.exe"
+    ],
+    "cmake.configureEnvironment": {
+        "PATH": "C:\\msys64\\ucrt64\\bin;${env:PATH}"
+    },
+    "C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/gcc.exe",
+    "C_Cpp.default.cStandard": "c17",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/include",
+        "C:/Program Files (x86)/Intel/oneAPI/mkl/latest/include"
+    ],
+    "code-runner.executorMap": {
+        "c": "cd \"$workspaceRoot\\build\" ; cmake --build . ; if ($?) { & \"$workspaceRoot\\build\\bin\\fem_lib.exe\" }"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true
+}
