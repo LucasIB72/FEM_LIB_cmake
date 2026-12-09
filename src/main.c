@@ -42,8 +42,9 @@ int main(void)
        ================================================================ */
 
     /* Malha de entrada: arquivo UNV (I-DEAS Universal File) exportado do
-       SALOME */
-    const char* unv_filename = "C:/Users/IHR_LB4129/source/repos/FEM_LIB_cmake/tests/r1/Mesh_1.unv";
+       SALOME. FEM_SOURCE_DIR e definido pelo CMake (raiz do projeto), entao
+       o caminho funciona em qualquer maquina onde o repositorio for clonado. */
+    const char* unv_filename = FEM_SOURCE_DIR "/tests/r1/Mesh_1.unv";
 
     /* Solver usado para resolver o sistema global: SOLVER_DENSE (LAPACK
        dsysv) ou SOLVER_SPARSE (MKL PARDISO, direto e paralelo). */

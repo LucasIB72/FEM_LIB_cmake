@@ -3,3 +3,7 @@ build/
 *.o
 *.obj
 *.vtk
+
+# Configuracao local do Claude Code (caminhos desta maquina)
+CLAUDE.local.md
+.claude/settings.local.json

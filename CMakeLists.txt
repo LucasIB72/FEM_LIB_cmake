@@ -11,6 +11,9 @@ file(GLOB FEM_SOURCES ${CMAKE_SOURCE_DIR}/src/*.c)
 add_executable(fem_lib ${FEM_SOURCES})
 target_include_directories(fem_lib PRIVATE ${CMAKE_SOURCE_DIR}/include)
 
+# Raiz do projeto disponivel no codigo (usada para localizar a malha de teste)
+target_compile_definitions(fem_lib PRIVATE FEM_SOURCE_DIR="${CMAKE_SOURCE_DIR}")
+
 # --- Intel MKL (mkl_rt, camada de threading sequential) --------------------
 # A MKL no Windows so distribui .lib no formato MS COFF (compativel com
 # MSVC). O GCC/MinGW nao le esse formato, entao geramos uma import library

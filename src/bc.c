@@ -42,13 +42,10 @@ void apply_displacement_bc_csr(int* rowIndex, int* columns, double* values,
         int d = bc->dof[b];
         double u_p = bc->value[b];
 
-        for (int p = rowIndex[d]; p < rowIndex[d + 1]; p++)
-        {
-            int j = columns[p];
-            if (j == d) continue;
-            F[j] -= values[p] * u_p;
-        }
-
+        /* Transfere a contribuicao do deslocamento prescrito para o lado
+           direito: F[i] -= K[i][d] * u_p, para toda linha i != d. A coluna d
+           e varrida uma unica vez (aqui), pois K e simetrica: varrer tambem
+           a linha d (K[d][j] = K[j][d]) subtrairia o mesmo termo duas vezes. */
         for (int i = 0; i < n; i++)
         {
             if (i == d) continue;
