@@ -4,6 +4,9 @@ build/
 *.obj
 *.vtk
 
+# Script do ParaView gerado a cada execucao (io_plots.c)
+view.py
+
 # Configuracao local do Claude Code (caminhos desta maquina)
 CLAUDE.local.md
 .claude/settings.local.json
